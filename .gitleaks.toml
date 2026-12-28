@@ -1,0 +1,9 @@
+# Secret scan settings: the default rules, with one generated file exempt.
+# release-manifest.json lists each file's path and SHA-256. A hash beside a file name that looks like a
+# credential matches the generic API key rule, so the manifest is not scanned.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Generated release manifest: file paths and SHA-256 hashes only"
+paths = ['''(^|/)release-manifest\.json$''']

@@ -1,0 +1,13 @@
+{
+  "environments": {
+    "Test": {
+      "baseUrl": "https://erp.example.com/ERP",
+      "company": "ACME",
+      "auth": {
+        "type": "windowsCredential",
+        "target": "ferry/Test",
+        "apiKeyTarget": "ferry/Test/api-key"
+      }
+    }
+  }
+}
